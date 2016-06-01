@@ -1,4 +1,4 @@
-**Texture Maps**
+**Texture Maps**  
 Structure: Name_MAPTYPE.filetype  
 EG: Carpet_DFS.tif  
 
